@@ -1,0 +1,6 @@
+- https://hosting.innova-tecs.com/
+- https://www.hostinger.com/pricing
+- https://render.com/
+- https://dash.cloudflare.com/
+- https://www.namecheap.com/domains
+- https://supabase.com/
